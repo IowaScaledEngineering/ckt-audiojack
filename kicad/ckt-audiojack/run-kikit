@@ -1,0 +1,3 @@
+#!/bin/bash
+
+kikit panelize -p ckt-audiojack-array.json ckt-audiojack.kicad_pcb ckt-audiojack-array.kicad_pcb
